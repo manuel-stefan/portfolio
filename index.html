@@ -27,7 +27,6 @@
             line-height: 1.6;
         }
 
-        /* Header / Nav */
         header {
             display: flex;
             justify-content: space-between;
@@ -69,7 +68,6 @@
             border-radius: 6px;
         }
 
-        /* Hero Section */
         .hero {
             padding: 80px 5% 40px;
             max-width: 1200px;
@@ -95,7 +93,6 @@
             max-width: 650px;
         }
 
-        /* Filter Buttons */
         .filters {
             padding: 30px 5%;
             max-width: 1200px;
@@ -123,7 +120,6 @@
             border-color: var(--accent);
         }
 
-        /* Portfolio Grid */
         .portfolio-grid {
             padding: 20px 5% 80px;
             max-width: 1200px;
@@ -178,7 +174,6 @@
             font-weight: 700;
         }
 
-        /* Call to Action Banner */
         .cta-banner {
             background: #111111;
             color: #ffffff;
@@ -213,7 +208,6 @@
             transform: translateY(-2px);
         }
 
-        /* Footer */
         footer {
             padding: 40px 5%;
             border-top: 1px solid var(--border-color);
@@ -251,7 +245,6 @@
         <p>Un site web profesionist este unul dintre cele mai puternice instrumente pentru afacerea ta — aduce clienți noi în timp ce tu te concentrezi pe munca ta.</p>
     </section>
 
-    <!-- Filtre Categorii -->
     <div class="filters">
         <button class="filter-btn active" data-filter="all">Toate</button>
         <button class="filter-btn" data-filter="business">Site-uri de Prezentare</button>
@@ -259,12 +252,11 @@
         <button class="filter-btn" data-filter="ai">Automatizări & AI</button>
     </div>
 
-    <!-- Grila Proiecte -->
     <main class="portfolio-grid" id="proiecte">
         
         <a href="#" class="project-card" data-category="ecommerce">
             <div class="img-wrapper">
-                <img src="https://unsplash.com" alt="Proiect 1">
+                <img src="https://picsum.photos" alt="Proiect 1">
             </div>
             <div class="project-category">Magazin Online</div>
             <h3 class="project-title">Nume Client 1</h3>
@@ -272,7 +264,7 @@
 
         <a href="#" class="project-card" data-category="business">
             <div class="img-wrapper">
-                <img src="https://unsplash.com" alt="Proiect 2">
+                <img src="https://picsum.photos" alt="Proiect 2">
             </div>
             <div class="project-category">Site de Prezentare</div>
             <h3 class="project-title">Nume Client 2</h3>
@@ -280,7 +272,7 @@
 
         <a href="#" class="project-card" data-category="ai">
             <div class="img-wrapper">
-                <img src="https://unsplash.com" alt="Proiect 3">
+                <img src="https://picsum.photos" alt="Proiect 3">
             </div>
             <div class="project-category">Aplicație Web & AI</div>
             <h3 class="project-title">Nume Client 3</h3>
@@ -288,7 +280,7 @@
 
         <a href="#" class="project-card" data-category="ecommerce">
             <div class="img-wrapper">
-                <img src="https://unsplash.com" alt="Proiect 4">
+                <img src="https://picsum.photos" alt="Proiect 4">
             </div>
             <div class="project-category">Magazin Online</div>
             <h3 class="project-title">Nume Client 4</h3>
@@ -296,7 +288,7 @@
 
         <a href="#" class="project-card" data-category="business">
             <div class="img-wrapper">
-                <img src="https://unsplash.com" alt="Proiect 5">
+                <img src="https://picsum.photos" alt="Proiect 5">
             </div>
             <div class="project-category">Site de Prezentare</div>
             <h3 class="project-title">Nume Client 5</h3>
@@ -304,7 +296,7 @@
 
         <a href="#" class="project-card" data-category="ai">
             <div class="img-wrapper">
-                <img src="https://unsplash.com" alt="Proiect 6">
+                <img src="https://picsum.photos" alt="Proiect 6">
             </div>
             <div class="project-category">Automatizări & AI</div>
             <h3 class="project-title">Nume Client 6</h3>
@@ -312,7 +304,6 @@
 
     </main>
 
-    <!-- Banner Contact -->
     <section class="cta-banner" id="contact">
         <h2>HAI SĂ CONSTRUIM CEVA <em>EXTRAORDINAR</em> ÎMPREUNĂ</h2>
         <a href="mailto:contact@domeniu.ro">TRIMITE UN MESAJ</a>
@@ -323,12 +314,21 @@
         <div>Email: contact@domeniu.ro | Tel: +40 700 000 000</div>
     </footer>
 
-    <!-- JavaScript pentru filtrarea proiectelor -->
     <script>
         const filterButtons = document.querySelectorAll('.filter-btn');
         const projectCards = document.querySelectorAll('.project-card');
 
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
 
+                const filterValue = button.getAttribute('data-filter');
 
-</body>
-</html>
+                projectCards.forEach(card => {
+                    const cardCategory = card.getAttribute('data-category');
+                    if (filterValue === 'all' || filterValue === cardCategory) {
+                        card.classList.remove('hide');
+                    } else {
+                        card.classList.add('hide');
+
