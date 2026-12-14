@@ -13,20 +13,17 @@
             --card-bg: #f8f9fa;
             --border-color: #e5e7eb;
         }
-
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         }
-
         body {
             background-color: var(--bg-color);
             color: var(--text-main);
             line-height: 1.6;
         }
-
         header {
             display: flex;
             justify-content: space-between;
@@ -36,63 +33,47 @@
             position: sticky;
             top: 0;
             background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(8px);
             z-index: 100;
         }
-
         .logo {
             font-size: 1.4rem;
             font-weight: 800;
-            letter-spacing: -0.5px;
             text-decoration: none;
             color: var(--text-main);
         }
-
         nav a {
             text-decoration: none;
             color: var(--text-main);
             margin-left: 25px;
             font-weight: 500;
             font-size: 0.95rem;
-            transition: opacity 0.2s;
         }
-
-        nav a:hover {
-            opacity: 0.6;
-        }
-
         .btn-cta {
             background: var(--accent);
             color: #fff !important;
             padding: 10px 20px;
             border-radius: 6px;
         }
-
         .hero {
             padding: 80px 5% 40px;
             max-width: 1200px;
             margin: 0 auto;
         }
-
         .hero h1 {
             font-size: clamp(2.5rem, 5vw, 4.5rem);
             font-weight: 800;
-            letter-spacing: -1.5px;
             line-height: 1.1;
             margin-bottom: 20px;
         }
-
         .hero h1 span {
             color: var(--text-muted);
             font-weight: 300;
         }
-
         .hero p {
             font-size: 1.15rem;
             color: var(--text-muted);
             max-width: 650px;
         }
-
         .filters {
             padding: 30px 5%;
             max-width: 1200px;
@@ -101,7 +82,6 @@
             flex-wrap: wrap;
             gap: 12px;
         }
-
         .filter-btn {
             background: transparent;
             border: 1px solid var(--border-color);
@@ -110,36 +90,28 @@
             cursor: pointer;
             font-size: 0.95rem;
             font-weight: 500;
-            transition: all 0.25s ease;
         }
-
-        .filter-btn:hover,
-        .filter-btn.active {
+        .filter-btn:hover, .filter-btn.active {
             background: var(--accent);
             color: #fff;
             border-color: var(--accent);
         }
-
         .portfolio-grid {
             padding: 20px 5% 80px;
             max-width: 1200px;
             margin: 0 auto;
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
             gap: 35px;
         }
-
         .project-card {
             display: block;
             text-decoration: none;
             color: inherit;
-            transition: transform 0.3s ease, opacity 0.3s ease;
         }
-
         .project-card.hide {
             display: none;
         }
-
         .img-wrapper {
             width: 100%;
             aspect-ratio: 4 / 3;
@@ -149,31 +121,21 @@
             margin-bottom: 15px;
             border: 1px solid var(--border-color);
         }
-
         .img-wrapper img {
             width: 100%;
             height: 100%;
             object-fit: cover;
-            transition: transform 0.5s ease;
         }
-
-        .project-card:hover .img-wrapper img {
-            transform: scale(1.05);
-        }
-
         .project-category {
             font-size: 0.85rem;
             color: var(--text-muted);
             text-transform: uppercase;
-            letter-spacing: 0.5px;
             margin-bottom: 4px;
         }
-
         .project-title {
             font-size: 1.35rem;
             font-weight: 700;
         }
-
         .cta-banner {
             background: #111111;
             color: #ffffff;
@@ -181,18 +143,10 @@
             padding: 80px 5%;
             margin-top: 40px;
         }
-
         .cta-banner h2 {
             font-size: clamp(2rem, 4vw, 3rem);
             margin-bottom: 25px;
-            letter-spacing: -1px;
         }
-
-        .cta-banner h2 em {
-            font-style: italic;
-            font-weight: 300;
-        }
-
         .cta-banner a {
             display: inline-block;
             background: #ffffff;
@@ -201,32 +155,16 @@
             border-radius: 6px;
             text-decoration: none;
             font-weight: 600;
-            transition: transform 0.2s;
         }
-
-        .cta-banner a:hover {
-            transform: translateY(-2px);
-        }
-
         footer {
             padding: 40px 5%;
             border-top: 1px solid var(--border-color);
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
-            align-items: center;
             color: var(--text-muted);
             font-size: 0.9rem;
             gap: 15px;
-        }
-
-        @media (max-width: 600px) {
-            nav a:not(.btn-cta) {
-                display: none;
-            }
-            .portfolio-grid {
-                grid-template-columns: 1fr;
-            }
         }
     </style>
 </head>
@@ -253,10 +191,9 @@
     </div>
 
     <main class="portfolio-grid" id="proiecte">
-        
         <a href="#" class="project-card" data-category="ecommerce">
             <div class="img-wrapper">
-                <img src="https://picsum.photos" alt="Proiect 1">
+                <img src="https://unsplash.com" alt="Proiect 1">
             </div>
             <div class="project-category">Magazin Online</div>
             <h3 class="project-title">Nume Client 1</h3>
@@ -264,7 +201,7 @@
 
         <a href="#" class="project-card" data-category="business">
             <div class="img-wrapper">
-                <img src="https://picsum.photos" alt="Proiect 2">
+                <img src="https://unsplash.com" alt="Proiect 2">
             </div>
             <div class="project-category">Site de Prezentare</div>
             <h3 class="project-title">Nume Client 2</h3>
@@ -272,36 +209,11 @@
 
         <a href="#" class="project-card" data-category="ai">
             <div class="img-wrapper">
-                <img src="https://picsum.photos" alt="Proiect 3">
+                <img src="https://unsplash.com" alt="Proiect 3">
             </div>
             <div class="project-category">Aplicație Web & AI</div>
             <h3 class="project-title">Nume Client 3</h3>
         </a>
-
-        <a href="#" class="project-card" data-category="ecommerce">
-            <div class="img-wrapper">
-                <img src="https://picsum.photos" alt="Proiect 4">
-            </div>
-            <div class="project-category">Magazin Online</div>
-            <h3 class="project-title">Nume Client 4</h3>
-        </a>
-
-        <a href="#" class="project-card" data-category="business">
-            <div class="img-wrapper">
-                <img src="https://picsum.photos" alt="Proiect 5">
-            </div>
-            <div class="project-category">Site de Prezentare</div>
-            <h3 class="project-title">Nume Client 5</h3>
-        </a>
-
-        <a href="#" class="project-card" data-category="ai">
-            <div class="img-wrapper">
-                <img src="https://picsum.photos" alt="Proiect 6">
-            </div>
-            <div class="project-category">Automatizări & AI</div>
-            <h3 class="project-title">Nume Client 6</h3>
-        </a>
-
     </main>
 
     <section class="cta-banner" id="contact">
@@ -315,20 +227,18 @@
     </footer>
 
     <script>
-        const filterButtons = document.querySelectorAll('.filter-btn');
-        const projectCards = document.querySelectorAll('.project-card');
-
-        filterButtons.forEach(button => {
-            button.addEventListener('click', () => {
-                filterButtons.forEach(btn => btn.classList.remove('active'));
-                button.classList.add('active');
-
-                const filterValue = button.getAttribute('data-filter');
-
-                projectCards.forEach(card => {
-                    const cardCategory = card.getAttribute('data-category');
-                    if (filterValue === 'all' || filterValue === cardCategory) {
-                        card.classList.remove('hide');
-                    } else {
-                        card.classList.add('hide');
-
+        const buttons = document.querySelectorAll('.filter-btn');
+        const cards = document.querySelectorAll('.project-card');
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                buttons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+                cards.forEach(card => {
+                    card.classList.toggle('hide', filter !== 'all' && card.getAttribute('data-category') !== filter);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
